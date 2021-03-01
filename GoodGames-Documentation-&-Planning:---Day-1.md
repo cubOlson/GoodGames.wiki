@@ -16,7 +16,7 @@ Day 1 Planning Requirements:
 [Feature List Reading](https://open.appacademy.io/learn/js-py---dec-2020-cohort-1-online/week-12-dec-2020-cohort-1-online/feature-list)
 - Build out & review feature list
 
-[Feature List Reading](https://open.appacademy.io/learn/js-py---dec-2020-cohort-1-online/week-12-dec-2020-cohort-1-online/feature-list)
+[User Stories Reading](https://open.appacademy.io/learn/js-py---dec-2020-cohort-1-online/week-12-dec-2020-cohort-1-online/feature-list)
 - Build out user stories
 - Define user story acceptance criteria
 - Breakdown life of a user story
