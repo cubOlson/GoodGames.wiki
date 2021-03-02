@@ -57,17 +57,17 @@ Welcome to your one-stop GoodGames(GG) planning resource!
   -They select the game they want to leave a review for which brings them to the game's product page
   -The user scrolls down to the comment section and selects a rating out of 5 starts and writes into the provided text box if they're logged in, or prompts user to log in or register if not.
 
-# Index.pug - Framework Template
+## Index.pug - Framework Template (1)
 - Navbar Top (everywhere)
     -logo & header (branding / link to home)
     -login & join
     -search bar
-
 - Footer
    - Company Contacts Link
    - CopyWrite info
    - Link to Github Repo
    - Link to help FAQ
+- Use this template to extend to other pages
 
 ## Main Page (1) 
 - Featured games banner -> links to product pages
