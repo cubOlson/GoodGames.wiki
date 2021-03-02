@@ -22,6 +22,8 @@ Welcome to your one-stop GoodGames(GG) planning resource!
 - Define user story acceptance criteria
 - Breakdown life of a user story
 
+&nbsp
+&nbsp
 
 ## Required MVP Features:
 - Games (Books)
