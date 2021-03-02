@@ -212,5 +212,4 @@ EXAMPLE: FeauxTweets Schema
 <li>Unique index on <code>[userId, fauxCommentId]</code>
 </li>
 </ul>
-
-            </div>
+</div>
