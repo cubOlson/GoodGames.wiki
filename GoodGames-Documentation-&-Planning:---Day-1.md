@@ -1,7 +1,7 @@
 Welcome to your one-stop GoodGames(GG) planning resource!
 
 
-## Day 1  - Objectives Punch List:
+# Day 1  - Objectives Punch List:
 
 [Project Planning Reading](https://open.appacademy.io/learn/js-py---dec-2020-cohort-1-online/week-12-dec-2020-cohort-1-online/group-project-planning)
 - Choose name / theme for project
@@ -22,10 +22,9 @@ Welcome to your one-stop GoodGames(GG) planning resource!
 - Define user story acceptance criteria
 - Breakdown life of a user story
 
-&nbsp
-&nbsp
+----------------
 
-## Required MVP Features:
+# Required MVP Features:
 - Games (Books)
 - Game Categories (Bookshelves)
 - Reviews
@@ -34,6 +33,9 @@ Welcome to your one-stop GoodGames(GG) planning resource!
 - Bonus: Search across multiple models
 - Bonus: Tags
 
+----------------
+
+# Web Page Framework and Samples
 
 ## Index.pug - Framework Template (1)
 - Navbar Top (everywhere)
@@ -77,7 +79,7 @@ Welcome to your one-stop GoodGames(GG) planning resource!
 
 
 ---------
-# User Story Drafts
+# User Story Drafts (WIP)
 
 ## User story - New User
   - As a new user I would arrive visit the website to find a new action RPG
