@@ -1,9 +1,9 @@
 Welcome to your one-stop GoodGames(GG) planning resource!
 
-Day 1 Planning Requirements:
+## Day 1  - Objectives Punch List:
 
 [Project Planning Reading](https://open.appacademy.io/learn/js-py---dec-2020-cohort-1-online/week-12-dec-2020-cohort-1-online/group-project-planning)
-- Choose name / theme
+- Choose name / theme for project
 
 [Github Repo Setup](https://open.appacademy.io/learn/js-py---dec-2020-cohort-1-online/week-12-dec-2020-cohort-1-online/setting-up-your-group-s-repository)
 - Setup Github repo
