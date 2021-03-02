@@ -1,6 +1,7 @@
 Welcome to your one-stop GoodGames(GG) planning resource!
 
-
+<p>&nbsp</p>
+<p>&nbsp</p>
 
 ## Day 1  - Objectives Punch List:
 
