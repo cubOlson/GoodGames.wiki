@@ -85,12 +85,12 @@
 ## Users Products Page (5)
   - Shows top 20 games for each category
 
-![Review Ranking Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Review%20Rankings%20Page.png?raw=true)
+![User Products Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Users%20Products%20Page.png?raw=true)
 
 ## User Account Preferences Page (6)
   - Shows the games the user has saved, played or otherwise interacted with
 
-![Users Games Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/User%20Account%20Preferences%20Page.png?raw=true)
+![Users Preferences Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/User%20Account%20Preferences%20Page.png?raw=true)
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
