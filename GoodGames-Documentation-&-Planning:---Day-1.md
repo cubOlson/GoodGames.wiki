@@ -70,10 +70,10 @@ Welcome to your one-stop GoodGames(GG) planning resource!
 
 ![Review Ranking Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Review%20Rankings%20Page.png?raw=true)
 
-## Review Rankings by Category Page (3)
-  - Shows top 20 games for each category
+## Users Products Page (4)
+  - Shows the games the user has saved, played or otherwise interacted with
 
-![Review Ranking Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Review%20Rankings%20Page.png?raw=true)
+![Users Games Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Users%20Products%20Page.png?raw=true)
 
 ## Single Product Page (3)
   - Displays photos or videos showcasing the product (game)
