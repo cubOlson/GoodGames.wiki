@@ -29,13 +29,12 @@ Welcome to your one-stop GoodGames(GG) planning resource!
 - Game Categories (Bookshelves)
 - Reviews
 - Played Status (will play, playing now, played)
-
-- Bonus: Search across multiple models
-- Bonus: Tags
+  - Bonus: Search across multiple models
+  - Bonus: Tags
 
 ----------------
 
-# Web Page Framework and Samples
+# Web Page Frameworks and Mockups
 
 ## Index.pug - Framework Template (1)
 - Navbar Top (everywhere)
