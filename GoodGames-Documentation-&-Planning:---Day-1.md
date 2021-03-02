@@ -44,15 +44,6 @@ Welcome to your one-stop GoodGames(GG) planning resource!
   -each product has dropdown with "Want to play" "Currently playing" and "Played" 
     -if user selects the "played option" they are prompted to rate and review
 
-# Product page
-  -Photos or videos demoing the product
-  -1 to 2 paragraph description of the game
-  -shows game details like Publisher, release date, platforms
-  -displays total number of ratings and avg score
-  -displays user reviews and review box for comments
-  -provides link to purchase game
-  *includes LFG nav bar for discord links
-
 # User story - New User
   -As a new user I would arrive visit the website to find a new action RPG
   -from the home page I see a list of best Action RPG games and click the link
@@ -78,16 +69,28 @@ Welcome to your one-stop GoodGames(GG) planning resource!
    - Link to Github Repo
    - Link to help FAQ
 
-# Main Page (1) 
+## Main Page (1) 
 - Featured games banner -> links to product pages
 - Most -> links to category rankings
 
 ![Main page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Main%20Page.png?raw=true)
 
-# Review Rankings by Category Page (2)
+## Review Rankings by Category Page (2)
   - Shows top 20 games for each category
   - Games rated by combo of (i) number of ratings and (ii) average rating score
   - Hovering over a games product display card shows a summary pop up with rankings and 
   - Each product has a dropdown below it with "Want to play" "Currently playing" and "Played" 
     - If user selects the "played option" they are prompted to rate and review the game
+
 ![Review Ranking Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Review%20Rankings%20Page.png?raw=true)
+
+## Single Product Page (3)
+  - Displays photos or videos showcasing the product (game)
+  - 1-2 paragraph description of the game
+  - Shows game details like Publisher, release date, platforms
+  - Displays total number of ratings and avg score
+  - Displays user reviews and review box for comments
+  - Provides link to purchase game
+  - *includes LFG nav bar for discord links* << potential bonus
+
+![Single Product Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Product%20Page.png?raw=true)
