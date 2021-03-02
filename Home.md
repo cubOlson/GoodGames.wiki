@@ -8,4 +8,5 @@ GoodGames is a clone of GoodReads that focuses on surfacing the most popular vid
 
 ## Planning Phase
 [Day 1](https://github.com/cubOlson/GoodGames/wiki/GoodGames:---Day-1): Github Setup, Roles, Feature Lists & User Stories Outline
+
 [Day 2](https://github.com/cubOlson/GoodGames/wiki/GoodGames:-Day-2): Database Schema and User Story Development
