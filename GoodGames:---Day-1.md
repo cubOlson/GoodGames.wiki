@@ -83,7 +83,7 @@
 ![Single Product Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Product%20Page.png?raw=true)
 
 ## Users Products Page (5)
-  - Shows top 20 games for each category
+  - Shows a list of games/products the user has engaged with on the site (favorites, 'has played', etc)
 
 ![User Products Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Users%20Products%20Page.png?raw=true)
 
