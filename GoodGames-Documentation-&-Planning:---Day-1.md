@@ -24,7 +24,14 @@ Welcome to your one-stop GoodGames(GG) planning resource!
 - Breakdown life of a user story
 
 
-Features and MVPs
+## Required MVP Features:
+- Games (Books)
+- Game Categories (Bookshelves)
+- Reviews
+- Played Status (will play, playing now, played)
+
+- Bonus: Search across multiple models
+- Bonus: Tags
 
 # Reviews
   - Opinion
@@ -71,8 +78,16 @@ Features and MVPs
    - Link to Github Repo
    - Link to help FAQ
 
-# Main Page
+# Main Page (1) 
 - Featured games banner -> links to product pages
 - Most -> links to category rankings
 
 ![Main page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Main%20Page.png?raw=true)
+
+# Review Rankings by Category Page (2)
+  - Shows top 20 games for each category
+  - Games rated by combo of (i) number of ratings and (ii) average rating score
+  - Hovering over a games product display card shows a summary pop up with rankings and 
+  - Each product has a dropdown below it with "Want to play" "Currently playing" and "Played" 
+    - If user selects the "played option" they are prompted to rate and review the game
+![Review Ranking Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Review%20Rankings%20Page.png?raw=true)
