@@ -20,3 +20,6 @@ Day 1 Planning Requirements:
 - Build out user stories
 - Define user story acceptance criteria
 - Breakdown life of a user story
+
+Main Page
+![Main page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Main%20Page.png?raw=true)
