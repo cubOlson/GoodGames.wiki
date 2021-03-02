@@ -64,18 +64,7 @@ Welcome to your one-stop GoodGames(GG) planning resource!
 
 ![Review Ranking Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Review%20Rankings%20Page.png?raw=true)
 
-## Review Rankings by Category Page (3)
-  - Shows top 20 games for each category
-
-
-![Review Ranking Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Review%20Rankings%20Page.png?raw=true)
-
-## Users Products Page (4)
-  - Shows the games the user has saved, played or otherwise interacted with
-
-![Users Games Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Users%20Products%20Page.png?raw=true)
-
-## Single Product Page (3)
+## Single Product Page (4)
   - Displays photos or videos showcasing the product (game)
   - 1-2 paragraph description of the game
   - Shows game details like Publisher, release date, platforms
@@ -85,6 +74,16 @@ Welcome to your one-stop GoodGames(GG) planning resource!
   - *includes LFG nav bar for discord links* << potential bonus
 
 ![Single Product Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Product%20Page.png?raw=true)
+
+## Users Products Page (5)
+  - Shows top 20 games for each category
+
+![Review Ranking Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Review%20Rankings%20Page.png?raw=true)
+
+## User Account Preferences Page (6)
+  - Shows the games the user has saved, played or otherwise interacted with
+
+![Users Games Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/User%20Account%20Preferences%20Page.png?raw=true)
 
 
 
