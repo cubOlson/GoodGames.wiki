@@ -1,7 +1,6 @@
 # User Stories
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## Sign Up
 As an unregistered and unauthorized user, I want to be able to sign up for GoodGames via a sign-up form.
