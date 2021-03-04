@@ -3,7 +3,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-
 ## Sign Up
 As an unregistered and unauthorized user, I want to be able to sign up for GoodGames via a sign-up form.
 
@@ -18,7 +17,6 @@ When I'm on the /signup page:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
 
 ## Log in
 As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
@@ -37,12 +35,14 @@ When I'm on the /login page:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-
 ## Demo User
 As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
 
 - When I'm on either the /signup or /login pages:
     - I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## Log Out
 As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
@@ -53,7 +53,6 @@ As a logged in user, I want to log out via an easy to find log out button on the
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-
 ## Update User Preferences
 As a logged in user on any page I can click on a cog in the top navbar to view my settings page.
 
@@ -63,7 +62,6 @@ As a logged in user on any page I can click on a cog in the top navbar to view m
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-
 ## Add Review for Game (Rating & Comments)
 As a logged in user I want to be able to review a game that I have already played
 - When I’m on the any page besides an individual product page, I can click on a game card to go to its product page
@@ -71,7 +69,6 @@ As a logged in user I want to be able to review a game that I have already playe
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
 
 ## Delete/Update Review for a Game
 As a logged in user, I want to be able to remove /update a review I previously made on a game in myGames Library.
@@ -82,7 +79,6 @@ As a logged in user, I want to be able to remove /update a review I previously m
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
 
 ## Navigate/Link to Purchase Game
 As a logged in or logged out user, I want to be able to easily find a link to purchase a game from the game’s product page.
