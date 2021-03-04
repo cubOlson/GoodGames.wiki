@@ -12,3 +12,5 @@
 [Day 2](https://github.com/cubOlson/GoodGames/wiki/GoodGames:-Day-2): Database Schema and User Story Development
 
 [User Stories](https://github.com/cubOlson/GoodGames/wiki/User-Stories)
+
+[Schema](https://github.com/cubOlson/GoodGames/wiki/Project-Schema)
