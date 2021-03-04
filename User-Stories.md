@@ -84,3 +84,5 @@ As a logged in user, I want to be able to remove /update a review I previously m
 As a logged in or logged out user, I want to be able to easily find a link to purchase a game from the game’s product page.
 - When in the game’s product page, I should see a link to purchase the game on Steam / Amazon / Apple,
   - I should be able to click on any of these links to redirect me to those sites to review and purchase
+
+SOURCE: [Link to Original Google Doc](https://docs.google.com/document/d/1aGezAf41XAja0KncIjgmovlwGJVVvzAGDgG9oZ3xNoU/edit#)
