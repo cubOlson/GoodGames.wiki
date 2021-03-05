@@ -13,8 +13,6 @@
 
 # Mockups
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
 ## Index.pug - Framework Template (1)
 - Navbar Top (everywhere)
     -logo & header (branding / link to home)
