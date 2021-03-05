@@ -7,10 +7,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## Planning Phase
-[Day 1](https://github.com/cubOlson/GoodGames/wiki/GoodGames:---Day-1): Github Setup, Roles, Feature Lists & User Stories Outline
-
-[Day 2](https://github.com/cubOlson/GoodGames/wiki/GoodGames:-Day-2): Database Schema and User Story Development
-
 [MVP Features & Page Mockups](https://github.com/cubOlson/GoodGames/wiki/Web-Page-Mockups)
 
 [User Stories](https://github.com/cubOlson/GoodGames/wiki/User-Stories)
