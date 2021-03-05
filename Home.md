@@ -11,4 +11,4 @@
 
 [User Stories](https://github.com/cubOlson/GoodGames/wiki/User-Stories)
 
-[Schema](https://github.com/cubOlson/GoodGames/wiki/Project-Schema)
+[Database Schema](https://github.com/cubOlson/GoodGames/wiki/Project-Schema)
