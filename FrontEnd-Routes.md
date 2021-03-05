@@ -1,5 +1,5 @@
 ## Across the Site
----
+
 /main
 
 /categories/:id
@@ -7,7 +7,7 @@
 /games/:id
 
 
----
+
 ## User Centric
 ---
 /users/login
