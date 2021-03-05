@@ -5,6 +5,9 @@
 - DELETE /api/games/:id/review (delete review)
 
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 ## 2. Add/Update game in User's games library 
 (occurs when user selects option from dropdown below game card (i.e. want to play, playing, played)
 
