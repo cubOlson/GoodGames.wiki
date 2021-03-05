@@ -12,6 +12,6 @@
 (occurs when user selects option from dropdown below game card (i.e. want to play, playing, played)
 
 - POST /api/users/:id/library/ (add game to user's game library)
-- PUT /api/users/:id/library/ (update status of a game in user's game library, i.e. playing >> played)
+- PUT /api/users/:id/library/ (update status in library; i.e. playing >> played)
 - DELETE /api/users/:id/library/ (remove a game from user's game library)
 
