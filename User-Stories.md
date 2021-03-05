@@ -101,8 +101,10 @@ As a logged in user on any page I can click on a cog in the top navbar to view m
 
 ## Add Review for Game (Rating & Comments)
 As a logged in user I want to be able to review a game that I have already played
-- When I’m on the any page besides an individual product page, I can click on a game card to go to its product page
-  - While on the product page I see a comment box where I can write and submit a new review for a game and a star ranking placeholder where I can click to select 1-5 stars so I can share my thoughts about the game with the public.
+- When I update the dropdown selection status of a game to 'Played', a prompt will appear asking if I want to leave a review
+  - If I opt to leave a review, I am redirected to the game's product page 
+    - While on the product page I see a comment box where I can write and submit a new review for a game and an like/dislike selection option 
+  - If I opt out, the prompt disappears
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -121,6 +123,24 @@ As a logged in user, I want to be able to remove /update a review I previously m
 As a logged in or logged out user, I want to be able to easily find a link to purchase a game from the game’s product page.
 - When in the game’s product page, I should see a link to purchase the game on Steam / Amazon / Apple,
   - I should be able to click on any of these links to redirect me to those sites to review and purchase
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+## Add Game to MyGames Library
+As a logged in user I want to be see a drop down below each game's product card
+- When I click on the drop down, I can select: Want to Play, Playing, Played as options. 
+  - After selecting, I want the game to be stored in MyGames Library with the status saved 
+     - so I can easily navigate to it again later
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+## Update Status or Remove Game from MyGames Library
+As a logged in user I want to be see all the games I've interacted with in MyGames Library
+- I want to be able to change the status of a game if I am playing or have finished playing a game 
+- I want the status bar to have a new option to "Remove from Library" which when selected will remove it from MyGames Library
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
