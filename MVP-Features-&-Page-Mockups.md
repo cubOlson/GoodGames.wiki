@@ -68,7 +68,8 @@ NOTE: Use this template to extend to other pages
 ![User Products Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Users%20Products%20Page.png?raw=true)
 
 ## 6. User Account Preferences Page
-  - Shows the games the user has saved, played or otherwise interacted with
+  - Shows the users account preferences with the ability to update: firstName, lastName, userName, phone, email, password
+  - Has button with ability to delete their account
 
 ![Users Preferences Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/User%20Account%20Preferences%20Page.png?raw=true)
 
