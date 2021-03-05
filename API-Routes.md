@@ -1,4 +1,4 @@
-## 1. Adding/Updating a user's game review
+## 1. Add/Update a user's game review
 
 - POST /api/games/:id/review (add new review)
 - PUT /api/games/:id/review (update review content or like status)
