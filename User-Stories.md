@@ -2,6 +2,48 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
+## Visiting Pages (Unregistered, Unauthorized)
+As an unregistered and unauthorized user, I want to be able to visit GoodGames and view popular video games.
+
+When I'm on the /home page:
+  - I would like to be able to see trending content at the top of the main page
+  - I would like to be able to see the most popular rated game for each game category displayed on the main page
+    - For a given category, I would like to click on the category and see a list of top games for that category.
+    - I would also like to be able to click directly on the most popular game displayed to go directly to its product page.
+
+When I'm on the game category page for a given category:
+  - I would like to be able to click on any given game's display card to navigate to its product page
+  - I would like to see a sidebar with links to other top games in other categories (or by platform/console ?= stretch goal)
+
+When I'm on a specific game's product page:
+  - I would like to be able to see an overview summary of the game's content, release date, available platforms and purchase links
+  - I would like to see the game's average rating from other users who have rated it
+  - I would like to be able to read reviews left by other users who have rated
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+## Visiting Pages (Registered, Authorized)
+As an unregistered and unauthorized user, I want to be able to visit GoodGames and view popular video games.
+
+When I'm on the /home page:
+  - I would like to be able to see trending content at the top of the main page
+  - I would like to be able to see the most popular rated game for each game category displayed on the main page
+    - For a given category, I would like to click on the category and see a list of top games for that category.
+    - I would also like to be able to click directly on the most popular game displayed to go directly to its product page.
+
+When I'm on the game category page for a given category:
+  - I would like to be able to click on any given game's display card to navigate to its product page
+  - I would like to see a sidebar with links to other top games in other categories (or by platform/console ?= stretch goal)
+
+When I'm on a specific game's product page:
+  - I would like to be able to see an overview summary of the game's content, release date, available platforms and purchase links
+  - I would like to see the game's average rating from other users who have rated it
+  - I would like to be able to read reviews left by other users who have rated
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 ## Sign Up
 As an unregistered and unauthorized user, I want to be able to sign up for GoodGames via a sign-up form.
 
