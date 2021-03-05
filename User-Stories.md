@@ -35,7 +35,7 @@ When I'm on the game category page for a given category:
 
 When I'm on a specific game's product page:
   - I would like to be able to see a text block below the product summary where I can leave a review and rate the game (1-5)
-    - If i've already reviewed a game and want to update/remove the game, I want to see a pre-populated template with my original review provided by default in the review box with the options to edit/delete my review
+    - If i've already reviewed a game and want to update/remove my review, I want to see my original review comments provided by default in the review box with the options to edit/delete my review.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
