@@ -11,7 +11,7 @@
 
 [Day 2](https://github.com/cubOlson/GoodGames/wiki/GoodGames:-Day-2): Database Schema and User Story Development
 
-[Web Page Mockups](https://github.com/cubOlson/GoodGames/wiki/Web-Page-Mockups)
+[MVP Features & Page Mockups](https://github.com/cubOlson/GoodGames/wiki/Web-Page-Mockups)
 
 [User Stories](https://github.com/cubOlson/GoodGames/wiki/User-Stories)
 
