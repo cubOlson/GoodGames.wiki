@@ -19,7 +19,9 @@
     - search bar(?)
     - Login
     - Sign Up 
+
 (if logged in)
+
     - logo
     - MyGames
     - MyReviews
