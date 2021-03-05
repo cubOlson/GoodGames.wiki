@@ -1,5 +1,5 @@
 ## Across the Site
----
+
 /main
 
 /categories/:id
@@ -9,7 +9,7 @@
 
 
 ## User Centric
----
+
 /users/login
 
 /users/signup
