@@ -1,7 +1,18 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-# Web Page Frameworks and Mockups
+# Required MVP Features:
+- Games (Books)
+- Game Categories (Bookshelves)
+- Reviews
+- Played Status (will play, playing now, played)
+  - Bonus: Search across multiple models
+  - Bonus: Tags
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+Page Mockups (displaying sample feature implementation)
 
 ## Index.pug - Framework Template (1)
 - Navbar Top (everywhere)
