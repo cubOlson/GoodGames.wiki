@@ -7,7 +7,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## Planning Phase
-[MVP Features & Page Mockups](https://github.com/cubOlson/GoodGames/wiki/Web-Page-Mockups)
+[MVP Features & Page Mockups](https://github.com/cubOlson/GoodGames/wiki/MVP-Features-&-Page-Mockups)
 
 [User Stories](https://github.com/cubOlson/GoodGames/wiki/User-Stories)
 
