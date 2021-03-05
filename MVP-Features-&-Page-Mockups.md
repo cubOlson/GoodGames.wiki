@@ -14,21 +14,21 @@
 # Mockups
 
 ## 1. Index (layout template)
-- Navbar Top (everywhere)
+- Navbar (logged out)
     - logo / links to home page
     - search bar(?)
     - Login
     - Sign Up 
 
-(if logged in)
-
+- Navbar (logged in)
     - logo
     - MyGames
     - MyReviews
     - Search Bar(?)
     - Log Out
     - Preferences / Gear Icon
-- Footer
+
+- Footer (LO + LI)
    - Company Contacts Link
    - CopyWrite info
    - Link to Github Repo
