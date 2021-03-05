@@ -31,7 +31,7 @@ When I'm on the /home page:
 
 When I'm on the game category page for a given category:
   - I would like to be able to select a dropdown below a given game to select options: 'Want to Play', 'Playing', 'Played'
-     - Selection an option for a game will then add the game to MyGames library to easily find its product page in the future
+     - Selecting an option for a game will then automatically add that game to MyGames library so I can easily find its product page again in the future
 
 When I'm on a specific game's product page:
   - I would like to be able to see a text block below the product summary where I can leave a review and rate the game (1-5)
