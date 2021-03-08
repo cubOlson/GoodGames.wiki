@@ -1,5 +1,3 @@
-# User Stories
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## Visiting Pages (Unregistered, Unauthorized)
