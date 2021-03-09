@@ -42,7 +42,7 @@ NOTE: Use this template to extend to other pages
 
 ![Main page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Main%20Page.png?raw=true)
 
-![Main wireframe screenshot]
+![Main wireframe screenshot](resources/FrontPage1.png)
 
 ## 3. Review Rankings by Category Page (3)
   - Shows top ~20 games for each category
