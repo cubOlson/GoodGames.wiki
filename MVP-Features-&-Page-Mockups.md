@@ -63,6 +63,7 @@ NOTE: Use this template to extend to other pages
   - Provides link to purchase game
   - *includes LFG nav bar for discord links* (? stretch goal)
 ![Single Product Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Product%20Page.png?raw=true)
+![Single Product Page wireframe](https://github.com/cubOlson/GoodGames/blob/main/resources/GamePage%20-%20Logged%20In.png)
 
 ## 5. Users MyGames Library Page
   - Shows a list of games the user has engaged with on the site (i.e. selected something from the dropdown 'has played', etc)
