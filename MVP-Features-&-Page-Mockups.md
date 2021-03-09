@@ -53,6 +53,7 @@ NOTE: Use this template to extend to other pages
     - If user selects the "played option" they are prompted to rate and review the game
 
 ![Review Ranking Page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Review%20Rankings%20Page.png?raw=true)
+![Review Ranking Page wireframe](https://github.com/cubOlson/GoodGames/blob/main/resources/CategoryPage.png)
 
 ## 4. Single Product Page
   - Displays photos or videos showcasing the product (game)
