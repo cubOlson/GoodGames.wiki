@@ -42,6 +42,8 @@ NOTE: Use this template to extend to other pages
 
 ![Main page screenshot](https://github.com/cubOlson/GoodGames/blob/main/resources/Main%20Page.png?raw=true)
 
+![Main wireframe screenshot](https://imgur.com/rDi4iQ2)
+
 ## 3. Review Rankings by Category Page (3)
   - Shows top ~20 games for each category
   - Games rated by combo of (i) number of ratings and (ii) average rating score
