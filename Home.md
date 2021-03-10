@@ -16,3 +16,5 @@
 [Frontend Routes](https://github.com/cubOlson/GoodGames/wiki/Frontend-Routes)
 
 [API Routes](https://github.com/cubOlson/GoodGames/wiki/API-Routes)
+
+[Bug Squashing Stories](https://github.com/cubOlson/GoodGames/wiki/Biggest-Bugs)
