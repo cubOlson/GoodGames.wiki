@@ -18,3 +18,5 @@
 [API Routes](https://github.com/cubOlson/GoodGames/wiki/API-Routes)
 
 [Bug Squashing Stories](https://github.com/cubOlson/GoodGames/wiki/Bug-Squashing-Stories)
+
+[Style Guide](https://github.com/cubOlson/GoodGames/wiki/Style-Guide)
