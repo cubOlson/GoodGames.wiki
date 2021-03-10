@@ -17,4 +17,4 @@
 
 [API Routes](https://github.com/cubOlson/GoodGames/wiki/API-Routes)
 
-[Bug Squashing Stories](https://github.com/cubOlson/GoodGames/wiki/Biggest-Bugs)
+[Bug Squashing Stories](https://github.com/cubOlson/GoodGames/wiki/Bug-Squashing-Stories)
