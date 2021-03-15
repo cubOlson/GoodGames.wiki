@@ -1,12 +1,25 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-# Required MVP Features:
-- Games (Books)
-- Game Categories (Bookshelves)
-- Reviews
-- Played Status (will play, playing now, played)
+# MVP Features:
+### Required
+- Games (Books) - display game 'cards' with game info
+- Game Categories (Bookshelves) - sort games into categories with their own pages
+- Reviews - be able to add a review for a game
+- Played Status (will play, playing now, played) - be able to 'save' a game and an associated played status
   - Bonus: Search across multiple models
   - Bonus: Tags
+
+
+### Stretch Goals Implemented
+- CSS/Brand: Full page width / sticky nav bar with nav content contained within page wrap (@Steve!!)
+- CSS/Brand: Custom form and button styling animations (@Steve!!/@Bergan!!)
+- CSS/Brand: Custom designed logo gif to animate popular 'good game' shorthand, 'gg' (@Cub!!)
+- CSS/Brand: Custom main page header (@Cub!!)
+- FEAT: Functional Search Bar (@Bergan!!)
+- FEAT: Dynamic javascript CRUD functionality for adding/updating/removing review comment from game page when logged in (@Drew!!)
+- FEAT: Dynamic javascript CRUD functionality for adding/updating/removing games from library when logged in (@Eric!!/@Cub!!) 
+- FEAT: Instant Demo Login functionality allowing others to login and review functionality with 1-click (@Drew!!/@Eric!!)
+- FEAT: Create Review page to render all games a user have left comments for, regardless if game is in user game library (@Drew!!/@Eric!!)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
