@@ -6,6 +6,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
+## Live Project
+[GoodGames](https://goodgames-appacademy.herokuapp.com/)
+
 ## Planning Phase
 [MVP Features & Page Mockups](https://github.com/cubOlson/GoodGames/wiki/MVP-Features-&-Page-Mockups)
 
