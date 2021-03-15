@@ -19,7 +19,7 @@
 - FEAT: Dynamic javascript for adding/updating/removing review comment from game page when logged in (@Drew!!)
 - FEAT: Dynamic javascript for adding/updating/removing games from library when logged in (@Eric!!/@Cub!!) 
 - FEAT: Instant Demo Login functionality allowing others to review functionality with 1-click (@Drew!!/@Eric!!)
-- FEAT: Create MyReviews page to show all games a user has left reviews for, regardless if game is in users library (@Drew!!/@Eric!!)
+- FEAT: Create MyReviews page to show all games a user has left reviews for (@Drew!!/@Eric!!)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
