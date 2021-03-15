@@ -16,10 +16,10 @@
 - CSS/Brand: Custom designed logo gif to animate popular 'good game' shorthand, 'gg' (@Cub!!)
 - CSS/Brand: Custom main page header (@Cub!!)
 - FEAT: Functional Search Bar (@Bergan!!)
-- FEAT: Dynamic javascript CRUD functionality for adding/updating/removing review comment from game page when logged in (@Drew!!)
-- FEAT: Dynamic javascript CRUD functionality for adding/updating/removing games from library when logged in (@Eric!!/@Cub!!) 
-- FEAT: Instant Demo Login functionality allowing others to login and review functionality with 1-click (@Drew!!/@Eric!!)
-- FEAT: Create Review page to render all games a user have left comments for, regardless if game is in user game library (@Drew!!/@Eric!!)
+- FEAT: Dynamic javascript for adding/updating/removing review comment from game page when logged in (@Drew!!)
+- FEAT: Dynamic javascript for adding/updating/removing games from library when logged in (@Eric!!/@Cub!!) 
+- FEAT: Instant Demo Login functionality allowing others to review functionality with 1-click (@Drew!!/@Eric!!)
+- FEAT: Create MyReviews page to show all games a user has left reviews for, regardless if game is in users library (@Drew!!/@Eric!!)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
