@@ -3,7 +3,7 @@
 ## Visiting Pages (Unregistered, Unauthorized)
 As an unregistered and unauthorized user, I want to be able to visit GoodGames and view popular video games.
 
-When I'm on the /home page:
+``` When I'm on the /home page: ```
   - I would like to be able to see trending content at the top of the main page
   - I would like to be able to see the most popular rated game for each game category displayed on the main page
     - For a given category, I would like to click on the category and see a list of top games for that category.
